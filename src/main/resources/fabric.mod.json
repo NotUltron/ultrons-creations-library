@@ -18,6 +18,9 @@
 		"main": [
 			"net.notultron.ultcreatelib.UltronsCreationsLibrary"
 		],
+		"client": [
+			"net.notultron.ultcreatelib.UltronsCreationsLibraryClient"
+		],
 		"fabric-datagen": [
 			"net.notultron.ultcreatelib.UltronsCreationsLibraryDataGenerator"
 		]
