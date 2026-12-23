@@ -16,10 +16,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"net.notultron.ultcreatelib.UltronSCreationsLibrary"
+			"net.notultron.ultcreatelib.UltronsCreationsLibrary"
 		],
 		"fabric-datagen": [
-			"net.notultron.ultcreatelib.UltronSCreationsLibraryDataGenerator"
+			"net.notultron.ultcreatelib.UltronsCreationsLibraryDataGenerator"
 		]
 	},
 	"mixins": [
