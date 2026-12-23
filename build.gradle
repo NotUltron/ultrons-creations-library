@@ -32,7 +32,7 @@ dependencies {
 
 	// Dependencies
 	compileOnly "com.tom5454.cpm:CustomPlayerModels-API:${project.cpm_api_version}"
-	runtimeOnly "com.tom5454.cpm:CustomPlayerModels-Fabric-${cpm_mc_version}	:${project.cpm_runtime_version}"
+	runtimeOnly "com.tom5454.cpm:CustomPlayerModels-Fabric-${cpm_mc_version}:${project.cpm_runtime_version}"
 
 	implementation "me.lucko:fabric-permissions-api:${project.permissions_api_version}"
 }
